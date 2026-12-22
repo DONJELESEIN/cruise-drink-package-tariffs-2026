@@ -1,0 +1,27 @@
+line_id,line_name,currency,package_id,package_name,daily_price_precruise,daily_price_onboard,gratuity_pct,daily_crew_gratuity_std,cabin_mate_required,daily_alcohol_cap,max_price_per_drink,cocktail_alacarte,beer_alacarte
+aida,AIDA Cruises,EUR,aida-light,AIDA Light,14.9,14.9,0,0,false,,,9.5,4.9
+aida,AIDA Cruises,EUR,aida-comfort,AIDA Comfort,24.9,24.9,0,0,true,,,9.5,4.9
+aida,AIDA Cruises,EUR,aida-comfort-deluxe,AIDA Comfort Deluxe,34.9,34.9,0,0,true,,,9.5,4.9
+aida,AIDA Cruises,EUR,aida-all-inclusive,AIDA All Inclusive Upgrade,39.9,39.9,0,0,true,,,9.5,4.9
+royal-caribbean,Royal Caribbean,USD,rc-refreshment,Refreshment Package,34,42,18,18.5,false,,,14,8.5
+royal-caribbean,Royal Caribbean,USD,rc-deluxe,Deluxe Beverage Package,78,105,18,18.5,true,,14,14,8.5
+carnival,Carnival Cruise Line,USD,carnival-bubbles,Bottomless Bubbles,9.5,9.5,18,16,false,15,,13.5,8.25
+carnival,Carnival Cruise Line,USD,carnival-cheers,CHEERS! Beverage Program,69.95,74.95,18,16,true,15,20,13.5,8.25
+msc,MSC Cruises,EUR,msc-alcohol-free,Alcohol-Free Package,28,34,0,12,false,15,,11.5,6.5
+msc,MSC Cruises,EUR,msc-easy,MSC Easy Package,46,52,0,12,true,15,9,11.5,6.5
+msc,MSC Cruises,EUR,msc-easy-plus,MSC Easy Plus Package,54,61,0,12,true,15,10,11.5,6.5
+msc,MSC Cruises,EUR,msc-premium-extra,MSC Premium Extra,74,85,0,12,true,15,14,11.5,6.5
+virgin-voyages,Virgin Voyages,USD,virgin-bar-tab,Prepaid Bar Tab (Bonus Credit),0,0,0,0,false,,,13,8
+ncl,Norwegian Cruise Line (NCL),USD,ncl-more-at-sea,More At Sea Beverage Promo,30,30,0,20,true,,15,15,8.5
+ncl,Norwegian Cruise Line (NCL),USD,ncl-open-bar,Unlimited Open Bar (Standalone),109,109,20,20,true,,15,15,8.5
+celebrity,Celebrity Cruises,USD,celebrity-zero-proof,Zero Proof Package,35,40,20,18,false,,,15,9
+celebrity,Celebrity Cruises,USD,celebrity-classic,Classic Drink Package,89,89,20,18,true,,10,15,9
+celebrity,Celebrity Cruises,USD,celebrity-premium,Premium Drink Package,109,109,20,18,true,,17,15,9
+costa,Costa Cruises,EUR,costa-mysoft,MySoft Drinks,26,29,0,11,false,,,10.5,5.5
+costa,Costa Cruises,EUR,costa-mydrinks,MyDrinks,38,42,0,11,true,,9,10.5,5.5
+costa,Costa Cruises,EUR,costa-mydrinks-plus,MyDrinks Plus,52,58,0,11,true,,12,10.5,5.5
+mein-schiff,TUI Cruises (Mein Schiff),EUR,ms-premium-ai,Premium Alles Inklusive (Standard),0,0,0,0,false,,,12.5,5.5
+mein-schiff,TUI Cruises (Mein Schiff),EUR,ms-ggf,Ganz Grosse Freiheit (Champagne & Gourmet),65,69,0,0,true,,,12.5,5.5
+po-uk,P&O Cruises (UK),GBP,po-alcohol-free,Alcohol-Free Package,24.95,27.95,0,0,false,15,,9.25,5.95
+po-uk,P&O Cruises (UK),GBP,po-classic,Classic Drinks Package,49.95,54.95,0,0,true,15,7.5,9.25,5.95
+po-uk,P&O Cruises (UK),GBP,po-deluxe,Deluxe Drinks Package,59.95,64.95,0,0,true,15,10.5,9.25,5.95
