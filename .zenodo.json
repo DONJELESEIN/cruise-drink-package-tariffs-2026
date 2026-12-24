@@ -1,0 +1,32 @@
+{
+  "title": "Cruise Line Drink Package Tariffs & Gratuity Rules Dataset (2026)",
+  "description": "CC-BY-4.0 open-data 2026 cruise line beverage package rates, automatic bar gratuities, drink caps, a la carte benchmarks, and cabin-mate rules across 10 major cruise fleets in JSON and CSV. Companion dataset for CruiseBarMath (https://cruisebarmath.com/).",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "CC-BY-4.0",
+  "creators": [
+    {
+      "name": "Zigha, Ibrahim"
+    }
+  ],
+  "keywords": [
+    "cruise",
+    "travel",
+    "pricing",
+    "tariffs",
+    "open-data",
+    "dataset"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://cruisebarmath.com/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://cruisebarmath.com/llms.txt",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}
